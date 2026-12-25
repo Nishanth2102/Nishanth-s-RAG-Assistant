@@ -1,0 +1,17 @@
+
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-chroma
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+chromadb
+pypdf
+python-dotenv
+pytest
+python-docx
+requests
+beautifulsoup4
